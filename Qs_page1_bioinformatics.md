@@ -6,3 +6,8 @@ Now, we take a metagenomic sample and after sequencing the sample and functional
 
 
 ***
+2. we start with sample annotation both taxonomic and functional. each ORF_amino_acid_seq when BLAST with refseq_protein database would yield this common name describing the function of the enzyme. Thus, we can create a database of ENZRXNs based on our metagenomic sample.
+Also, from taxonomic annotation, we can get a collection of PGDBs of single organisms.
+Finally we can find for each organism's PGDB, what percentage of pathways probable to be found the metagenomic sample. Example: 90% of pathways in organism A's PGDB may be found in metagenomic sample. So, we can interpret that organism A most likely present in the metagenome. This way we can also study the diversity of the sample metagenome.
+***
+***
