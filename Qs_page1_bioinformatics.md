@@ -10,4 +10,19 @@ Now, we take a metagenomic sample and after sequencing the sample and functional
 Also, from taxonomic annotation, we can get a collection of PGDBs of single organisms.
 Finally we can find for each organism's PGDB, what percentage of pathways probable to be found the metagenomic sample. Example: 90% of pathways in organism A's PGDB may be found in metagenomic sample. So, we can interpret that organism A most likely present in the metagenome. This way we can also study the diversity of the sample metagenome.
 ***
+3. Is it possible that there exists a certain gene that is responsible for creation of a new species? or the same gene responsible for gene expression of other genes in the sequence?
+***
+***
+***
+***
+***
+***
+***
+***
+***
+***
+***
+***
+***
+***
 ***
