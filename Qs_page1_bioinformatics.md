@@ -12,6 +12,7 @@ Finally we can find for each organism's PGDB, what percentage of pathways probab
 ***
 4. Explain the concept of Later Gene Transfer or Horizontal Gene Transfer.
 ***
+5. Why do cells die? What would happen if cells do not die at all?
 ***
 ***
 ***
