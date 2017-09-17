@@ -8,6 +8,7 @@ https://www.biostars.org/p/88944/
 http://www.drive5.com/usearch/manual/blast6out.html
 ***
 ***
+blastn -query /home/chiranjib/Desktop/RiboCensus/output/combined/cluster/query1.fasta -db /home/chiranjib/Desktop/RiboCensus/ribo-databases/formatted/SILVA_128_SSURef_tax_silva -outfmt 6 -num_alignments 4 -out output8.txt
 ***
 blastn -query /home/chiranjib/Desktop/RiboCensus/output/combined/cluster/query1.fasta -db /home/chiranjib/Desktop/RiboCensus/ribo-databases/formatted/SILVA_128_SSURef_tax_silva -outfmt 6 -out output3.txt
 ***
