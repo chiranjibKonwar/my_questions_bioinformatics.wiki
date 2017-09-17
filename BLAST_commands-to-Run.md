@@ -17,11 +17,11 @@ blastn -query /home/chiranjib/Desktop/RiboCensus/output/combined/cluster/query1.
 ***
 **IMPORTANT THINGS TO KNOW:**
 
-Observations: If the gap penalty is too large, gaps are avoided and the sequences can not be properly
-aligned. If the gap penalty is too low, gaps are inserted everywhere to prevent mismatches. This does not
-produce any informative alignement. The "best" alignment is obtained for an intermediary gap penalty.
+Observations: If the **gap penalty** is too large, gaps are avoided and the sequences can not be properly
+aligned. If the **gap penalty** is too low, gaps are inserted everywhere to prevent mismatches. This does not
+produce any informative alignement. The "best" alignment is obtained for an intermediary **gap penalty**.
 Remark: The scores of these different alignments can not be compared (neither used to select the best
-alignment) because their scale depends on the gap penalty.
+alignment) because their scale depends on the **gap penalty**.
 ***
 ***
 ***
