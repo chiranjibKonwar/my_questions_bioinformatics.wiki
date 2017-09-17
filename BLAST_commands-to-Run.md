@@ -3,6 +3,7 @@ blastn -query /home/chiranjib/Desktop_till_Aug1/Programming/RiboCensus/output/co
 ***
 **HOW TO INTERPRET BLAST RESULTS?**
 http://www.metagenomics.wiki/
+http://www.metagenomics.wiki/tools/blast/blastn-output-format-6
 ***
 ***
 ***
