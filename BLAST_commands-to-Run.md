@@ -153,6 +153,7 @@ The supported format specifiers are:
         [-version]
 
 ***
+**Note: There is a difference in e-value depending on whether you use -db or -subject.**
 ***
 ***
 ***
