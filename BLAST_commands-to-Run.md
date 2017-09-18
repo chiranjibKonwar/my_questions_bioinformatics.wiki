@@ -11,7 +11,6 @@ https://www.biostars.org/p/88944/
 
 http://www.drive5.com/usearch/manual/blast6out.html
 ***
-***
 blastn -query /home/chiranjib/Desktop/RiboCensus/output/combined/cluster/query1.fasta -db /home/chiranjib/Desktop/RiboCensus/ribo-databases/formatted/SILVA_128_SSURef_tax_silva -outfmt 6 -num_alignments 4 -out output8.txt
 ***
 blastn -query /home/chiranjib/Desktop/RiboCensus/output/combined/cluster/query1.fasta -db /home/chiranjib/Desktop/RiboCensus/ribo-databases/formatted/SILVA_128_SSURef_tax_silva -outfmt 6 -out output3.txt
@@ -38,14 +37,16 @@ a database search by chance. The lower the E value, the more significant the sco
 (N = n*m where n is the length of the query sequence and m is
 the length of the database).
 ***
-***
 **BLAST -outfmt 7 format specifiers**
 
 Options 6, 7, and 10 can be additionally configured to produce
-   a custom format specified by space delimited format specifiers.
-   The supported format specifiers are:
-        qseqid means Query Seq-id
-           qgi means Query GI
+a custom format specified by space delimited format specifiers.
+The supported format specifiers are:
+
+ |format specifier| Full Form|
+ |---------------:|---------:|
+ |qseqid means| Query Seq-id|
+ |qgi means |Query GI|
           qacc means Query accesion
        qaccver means Query accesion.version
           qlen means Query sequence length
