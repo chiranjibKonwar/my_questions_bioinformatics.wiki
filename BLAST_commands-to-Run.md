@@ -37,8 +37,11 @@ a database search by chance. The lower the E value, the more significant the sco
 (N = n*m where n is the length of the query sequence and m is
 the length of the database).
 ***
-**BLAST -outfmt 7 format specifiers**
+**blastn -query FASTAFILE -db DBNAME -outfmt '7 std qframe sframe'**
+will give you tabular output with comments (7) with the "standard" 12 columns
+and the additional two columns qframe and sframe.
 
+**BLAST -outfmt 7 format specifiers**
 Options 6, 7, and 10 can be additionally configured to produce
 a custom format specified by space delimited format specifiers.
 The supported format specifiers are:
