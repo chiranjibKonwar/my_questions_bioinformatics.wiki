@@ -43,10 +43,9 @@ Options 6, 7, and 10 can be additionally configured to produce
 a custom format specified by space delimited format specifiers.
 The supported format specifiers are:
 
- |format specifier| Full Form|
- |---------------:|---------:|
- |qseqid means| Query Seq-id|
- |qgi means |Query GI|
+ 
+        qseqid means Query Seq-id
+           qgi means Query GI
           qacc means Query accesion
        qaccver means Query accesion.version
           qlen means Query sequence length
@@ -85,7 +84,9 @@ The supported format specifiers are:
    Default = `0'
 
 ***
- blastn [-h]
+ **blastn [-h]**
+
+
         [-help]
         [-import_search_strategy filename]
         [-export_search_strategy filename] 
