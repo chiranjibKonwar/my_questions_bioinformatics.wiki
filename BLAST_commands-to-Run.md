@@ -37,10 +37,52 @@ a database search by chance. The lower the E value, the more significant the sco
 **E-val (S) = P-val (S) * N where N is the size of the search space**
 (N = n*m where n is the length of the query sequence and m is
 the length of the database).
-
-
 ***
 ***
+**BLAST -outfmt 7 format specifiers**
+
+Options 6, 7, and 10 can be additionally configured to produce
+   a custom format specified by space delimited format specifiers.
+   The supported format specifiers are:
+        qseqid means Query Seq-id
+           qgi means Query GI
+          qacc means Query accesion
+       qaccver means Query accesion.version
+          qlen means Query sequence length
+        sseqid means Subject Seq-id
+     sallseqid means All subject Seq-id(s), separated by a ';'
+           sgi means Subject GI
+        sallgi means All subject GIs
+          sacc means Subject accession
+       saccver means Subject accession.version
+       sallacc means All subject accessions
+          slen means Subject sequence length
+        qstart means Start of alignment in query
+          qend means End of alignment in query
+        sstart means Start of alignment in subject
+          send means End of alignment in subject
+          qseq means Aligned part of query sequence
+          sseq means Aligned part of subject sequence
+        evalue means Expect value
+      bitscore means Bit score
+         score means Raw score
+        length means Alignment length
+        pident means Percentage of identical matches
+        nident means Number of identical matches
+      mismatch means Number of mismatches
+      positive means Number of positive-scoring matches
+       gapopen means Number of gap openings
+          gaps means Total number of gaps
+          ppos means Percentage of positive-scoring matches
+        frames means Query and subject frames separated by a '/'
+        qframe means Query frame
+        sframe means Subject frame
+          btop means Blast traceback operations (BTOP)
+   When not provided, the default value is:
+   'qseqid sseqid pident length mismatch gapopen qstart qend sstart send
+   evalue bitscore', which is equivalent to the keyword 'std'
+   Default = `0'
+
 ***
 ***
 ***
